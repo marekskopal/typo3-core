@@ -81,8 +81,6 @@ lib.breadcrumb {
 
         1 = TMENU
         1 {
-            noBlur = 1
-
             NO = 1
             NO {
                 wrapItemAndSub = <li class="breadcrumb-item">|</li>
@@ -139,7 +137,6 @@ lib.language {
         wrap =
         1 = TMENU
         1 {
-            noBlur = 1
             NO = 1
             NO {
                 linkWrap = <li>|</li>
@@ -152,7 +149,7 @@ lib.language {
                         additionalParams = {$page.language.additionalParams}
                         additionalParams.insertData = 1
                         addQueryString = 1
-                        addQueryString.exclude = L,id,cHash,no_cache
+                        addQueryString.exclude = id,cHash,no_cache
                         no_cache = 0
                     }
                 }
@@ -193,7 +190,6 @@ lib.navigation {
 ##############################
 #### LIB Parsing Function ####
 ##############################
-lib.stdheader >
 lib.parseFunc {
     nonTypoTagStdWrap >
     tags.link.typolink.target >
@@ -238,11 +234,6 @@ page {
     typeNum = 0
     shortcutIcon = {$page.includePath.images}favicon.ico
 
-    5 <  styles.content.editPanelPage
-    5 {
-        stdWrap.wrap = <div class="typo3-feedit-page">|</div>
-        stdWrap.required = 1
-    }
     10 = FLUIDTEMPLATE
     10 {
         templateName.stdWrap.cObject = CASE
@@ -330,8 +321,6 @@ page {
 config {
     no_cache = {$config.no_cache}
     pageTitleFirst = 1
-    linkVars = L
-    admPanel = 0
     contentObjectExceptionHandler = 0
     debug = 0
     cache_period = 86400
@@ -347,7 +336,6 @@ config {
         created by Marek Skopal
     )
     absRefPrefix = auto
-    noScaleUp = 1
     spamProtectEmailAddresses = 1
     spamProtectEmailAddresses_atSubst = @
     spamProtectEmailAddresses_lastDotSubst = .<span class="hidden">.</span>
