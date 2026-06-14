@@ -268,7 +268,7 @@ page {
         variables {
             applicationContext = TEXT
             applicationContext {
-                stdWrap.data = getenv : TYPO3_CONTEXT
+                stdWrap.data = applicationcontext
             }
 
             pageTitle = TEXT
