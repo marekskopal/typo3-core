@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Skopal\MsCore\RecordList;
 
+use TYPO3\CMS\Backend\Module\ModuleInterface;
 use TYPO3\CMS\Backend\Template\Components\Buttons\ButtonInterface;
 use TYPO3\CMS\Core\Imaging\IconSize;
 use TYPO3\CMS\Core\Type\Bitmask\Permission;
@@ -43,6 +44,7 @@ class DatabaseRecordList extends \TYPO3\CMS\Backend\RecordList\DatabaseRecordLis
             ));
             $dataAttributes['new'] = 'page';
         } else {
+            $module = $this->request->getAttribute('module');
             $button->setIcon($this->iconFactory->getIcon('actions-plus', IconSize::SMALL));
             $button->setHref((string)$this->uriBuilder->buildUriFromRoute(
                 'record_edit',
@@ -52,7 +54,7 @@ class DatabaseRecordList extends \TYPO3\CMS\Backend\RecordList\DatabaseRecordLis
                             $this->id => 'new',
                         ],
                     ],
-                    'module' => $this->request->getAttribute('module')?->getIdentifier() ?? '',
+                    'module' => $module instanceof ModuleInterface ? $module->getIdentifier() : '',
                     'returnUrl' => $this->listURL(),
                 ]
             ));
