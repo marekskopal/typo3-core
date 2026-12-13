@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 $EM_CONF[$_EXTKEY] = [
-    'title' => 'Marek Skopal - Core',
+    'title' => 'Marek Skopal Core',
     'description' => 'Core settings extension.',
     'category' => 'misc',
     'shy' => '',

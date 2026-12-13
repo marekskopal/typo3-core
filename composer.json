@@ -1,7 +1,7 @@
 {
     "name": "marekskopal/typo3-core",
     "type": "typo3-cms-extension",
-    "description": "Core plugin for Marek Skopal's TYPO3 CMS webs",
+    "description": "Marek Skopal Core - Core plugin for Marek Skopal's TYPO3 CMS webs",
     "keywords": [
         "TYPO3"
     ],
@@ -31,7 +31,11 @@
     },
     "extra": {
         "typo3/cms": {
-            "extension-key": "ms_core"
+            "extension-key": "ms_core",
+            "version": "14.1.3",
+            "Package": {
+                "providesPackages": {}
+            }
         }
     },
     "config": {
