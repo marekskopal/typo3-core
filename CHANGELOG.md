@@ -5,6 +5,12 @@ All notable changes to `ms_core` are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [14.2.1] - 2026-12-21
+
+### Changed
+
+- `marekskopal/typo3-gallery` is no longer required, only suggested, and ms_core no longer includes its lightbox script and CSS. The content templates keep the lightbox markup; a site that wants the lightbox requires the gallery and adds its site set `marekskopal/typo3-gallery-news`, which loads the script on every page. Without it, zoomable images open the image itself.
+
 ## [14.2.0] - 2026-12-21
 
 ### Changed
@@ -384,6 +390,7 @@ Initial release: the shared base configuration for Marek Skopal's TYPO3 CMS webs
   - `ImageRenderingController` renders RTE images as responsive, lazy-loaded `<figure>` elements with captions.
 - `FlexImageViewHelper`, which outputs a `flex:` style based on an image's aspect ratio, and `PageBrowsingViewHelper` for indexed_search.
 
+[14.2.1]: https://github.com/marekskopal/typo3-core/releases/tag/v14.2.1
 [14.2.0]: https://github.com/marekskopal/typo3-core/releases/tag/v14.2.0
 [14.1.4]: https://github.com/marekskopal/typo3-core/releases/tag/v14.1.4
 [14.1.3]: https://github.com/marekskopal/typo3-core/releases/tag/v14.1.3

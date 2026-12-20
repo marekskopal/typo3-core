@@ -7,7 +7,7 @@ $EM_CONF[$_EXTKEY] = [
     'description' => 'Core settings extension.',
     'category' => 'misc',
     'shy' => '',
-    'version' => '14.2.0',
+    'version' => '14.2.1',
     'dependencies' => '',
     'conflicts' => '',
     'priority' => '',
@@ -28,11 +28,11 @@ $EM_CONF[$_EXTKEY] = [
             'typo3' => '14.3.0',
             'fluid_styled_content' => '14.3.0',
             'rte_ckeditor_image' => '14.1.0',
-            'ms_gallery' => '1.0.0',
         ],
         'conflicts' =>[
         ],
         'suggests' => [
+            'ms_gallery' => '1.0.0',
         ],
     ]
 ];

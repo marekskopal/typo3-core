@@ -67,9 +67,12 @@ The `page` object (PAGE typeNum=0) uses FLUIDTEMPLATE. Template paths are config
 
 Included globally via TypoScript in `page.includeJSFooterlibs`:
 - Bootstrap (with Popper, `bootstrap-popper.min.js`)
-- The ms-lightbox script and CSS of `marekskopal/typo3-gallery` (EXT:ms_gallery), dependency-free, for zoomable
-  images: content galleries and single images (`image_zoom`), and links with the class `ms-lightbox-item` in text
 - Site-specific `main.js` (from `{$page.includePath.javascript}`)
+
+Zoomable content images (`image_zoom`, galleries, links with the class `ms-lightbox-item` in text) carry the
+markup of the ms-lightbox of `marekskopal/typo3-gallery` (EXT:ms_gallery), which is only suggested: a site that wants
+the lightbox installs it and loads its script (site set `marekskopal/typo3-gallery-news`); without it the links open
+the image itself.
 
 ### Fluid Templates (`Resources/Private/View/`)
 

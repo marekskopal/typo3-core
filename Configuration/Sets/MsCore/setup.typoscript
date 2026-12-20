@@ -216,9 +216,6 @@ page.includeJSFooterlibs {
 }
 
 page.includeJSFooter {
-    # Lightbox of EXT:ms_gallery for zoomable images; the same key as its news set, so it is included once.
-    msLightbox = EXT:ms_gallery/Resources/Public/JavaScript/ms-lightbox.js
-    msLightbox.defer = 1
     main = {$page.includePath.javascript}main.js
     main.async = {$page.includeJS.async}
 }
@@ -296,7 +293,6 @@ page {
         copyright = {$page.meta.copyright}
     }
     includeCSS {
-        msLightbox = EXT:ms_gallery/Resources/Public/Css/ms-lightbox.css
         theme = {$page.includePath.css}styles.min.css
     }
 }
