@@ -5,7 +5,7 @@ All notable changes to `ms_core` are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [14.2.0] - 2026-12-21
 
 ### Changed
 
@@ -384,6 +384,7 @@ Initial release: the shared base configuration for Marek Skopal's TYPO3 CMS webs
   - `ImageRenderingController` renders RTE images as responsive, lazy-loaded `<figure>` elements with captions.
 - `FlexImageViewHelper`, which outputs a `flex:` style based on an image's aspect ratio, and `PageBrowsingViewHelper` for indexed_search.
 
+[14.2.0]: https://github.com/marekskopal/typo3-core/releases/tag/v14.2.0
 [14.1.4]: https://github.com/marekskopal/typo3-core/releases/tag/v14.1.4
 [14.1.3]: https://github.com/marekskopal/typo3-core/releases/tag/v14.1.3
 [14.1.2]: https://github.com/marekskopal/typo3-core/releases/tag/v14.1.2
