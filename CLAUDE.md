@@ -66,10 +66,9 @@ The `page` object (PAGE typeNum=0) uses FLUIDTEMPLATE. Template paths are config
 ### Frontend Assets (`Resources/Public/Javascript/`)
 
 Included globally via TypoScript in `page.includeJSFooterlibs`:
-- jQuery 4.0.0
 - Bootstrap (with Popper, `bootstrap-popper.min.js`)
-- lightGallery (all plugins)
-- Custom `ms-gallery.js`
+- The ms-lightbox script and CSS of `marekskopal/typo3-gallery` (EXT:ms_gallery), dependency-free, for zoomable
+  images: content galleries and single images (`image_zoom`), and links with the class `ms-lightbox-item` in text
 - Site-specific `main.js` (from `{$page.includePath.javascript}`)
 
 ### Fluid Templates (`Resources/Private/View/`)

@@ -211,17 +211,14 @@ lib.parseFunc_RTE {
 ##############################
 
 page.includeJSFooterlibs {
-    jquery = EXT:ms_core/Resources/Public/Javascript/jquery-4.0.0.min.js
-    jquery.async = {$page.includeJS.async}
     bootstrap = EXT:ms_core/Resources/Public/Javascript/bootstrap-popper.min.js
     bootstrap.async = {$page.includeJS.async}
-    lightGallery = EXT:ms_core/Resources/Public/Javascript/lightGallery/js/lightgallery-all.min.js
-    lightGallery.async = {$page.includeJS.async}
 }
 
 page.includeJSFooter {
-    msGallery = EXT:ms_core/Resources/Public/Javascript/ms-gallery.js
-    msGallery.async = {$page.includeJS.async}
+    # Lightbox of EXT:ms_gallery for zoomable images; the same key as its news set, so it is included once.
+    msLightbox = EXT:ms_gallery/Resources/Public/JavaScript/ms-lightbox.js
+    msLightbox.defer = 1
     main = {$page.includePath.javascript}main.js
     main.async = {$page.includeJS.async}
 }
@@ -299,7 +296,7 @@ page {
         copyright = {$page.meta.copyright}
     }
     includeCSS {
-        lightGallery = EXT:ms_core/Resources/Public/Javascript/lightGallery/css/lightgallery.min.css
+        msLightbox = EXT:ms_gallery/Resources/Public/Css/ms-lightbox.css
         theme = {$page.includePath.css}styles.min.css
     }
 }

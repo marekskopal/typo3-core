@@ -23,7 +23,7 @@
 
 		<f:if condition="{data.bodytext}">
 			<f:then>
-				<div class="ce-bodytext lightgallery-text">
+				<div class="ce-bodytext" data-ms-lightbox="" data-ms-lightbox-id="c{data.uid}-text">
 					<f:if condition="{gallery.position.noWrap}">
 						<f:render partial="Header/All" arguments="{_all}" />
 					</f:if>

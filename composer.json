@@ -17,6 +17,7 @@
     "require": {
         "georgringer/news": "^14.0.0",
         "georgringer/numbered-pagination": "^2.1",
+        "marekskopal/typo3-gallery": "^1.0",
         "netresearch/rte-ckeditor-image": "^13.2",
         "tpwd/ke_search": "^7.0",
         "typo3/cms-backend": "^14.3.12",

@@ -9,7 +9,7 @@
 		<f:else>
 			<f:if condition="{data.image_zoom}">
 				<f:then>
-					<a class="lightgallery-link d-inline-block" href="{f:uri.image(image:file, maxWidth:1920, maxHeight:1080)}">
+					<a class="ms-lightbox-item d-inline-block" href="{f:uri.image(image:file, maxWidth:1920, maxHeight:1080)}" data-ms-lightbox-group="c{data.uid}" data-caption="{file.description}">
 						<f:render partial="Media/Rendering/Image" arguments="{file: file, dimensions: dimensions, settings: settings}" />
 					</a>
 				</f:then>

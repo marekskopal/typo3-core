@@ -4,8 +4,8 @@
 >
 
 <f:if condition="{gallery.rows}">
-	<div class="lightgallery gallery{f:if(condition: data.imageborder, then: ' border')}" data-xs-columns="2" data-sm-columns="{f:if(condition:'gallery.count.columns > 2', then:'3', else: '2')}" data-md-columns="{gallery.count.columns}" data-count-images="{gallery.count.files}">
-		<div class="lightgallery-content">
+	<div class="gallery{f:if(condition: data.imageborder, then: ' border')}" data-ms-lightbox="" data-ms-lightbox-id="c{data.uid}" data-count-images="{gallery.count.files}">
+		<div class="gallery-content">
 			<f:for each="{gallery.rows}" as="row">
 				<div class="row{f:if(condition: '{gallery.position.horizontal} == \'center\'', then: ' justify-content-center')} mx--2">
 					<f:for each="{row.columns}" as="column">

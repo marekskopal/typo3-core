@@ -5,6 +5,16 @@ All notable changes to `ms_core` are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Zoomable content images open in the dependency-free lightbox of `marekskopal/typo3-gallery` (EXT:ms_gallery), which is now required. Galleries of a content element and its text are grouped per element (`data-ms-lightbox`); a single zoomable image outside a gallery is grouped by its content element. The image description becomes the lightbox caption.
+
+### Removed
+
+- The bundled jQuery 4.0.0, lightGallery 1.10.0 and `ms-gallery.js`, and their global includes (`page.includeJSFooterlibs.jquery`, `.lightGallery`, `page.includeJSFooter.msGallery`, `page.includeCSS.lightGallery`). Sites that used jQuery in their own scripts must include it themselves. The classes `lightgallery`, `lightgallery-content`, `lightgallery-link` and `lightgallery-text` are gone from the content templates; the gallery wrapper is now `gallery-content`.
+
 ## [14.1.4] - 2026-12-13
 
 ### Security

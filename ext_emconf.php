@@ -27,7 +27,8 @@ $EM_CONF[$_EXTKEY] = [
         'depends' => [
             'typo3' => '14.3.0',
             'fluid_styled_content' => '14.3.0',
-            'rte_ckeditor_image' => '14.1.0'
+            'rte_ckeditor_image' => '14.1.0',
+            'ms_gallery' => '1.0.0',
         ],
         'conflicts' =>[
         ],
