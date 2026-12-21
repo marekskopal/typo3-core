@@ -5,6 +5,12 @@ All notable changes to `ms_core` are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+
+- The extension manager's *Composer Support of Extensions* no longer reports "Extension Title missing". TYPO3 checks that the `composer.json` description is exactly "<ext_emconf title> - <ext_emconf description>"; 14.1.4 changed only the `composer.json` side, so the `ext_emconf.php` description ("Core settings extension.") still differed. It now reads "Core plugin for Marek Skopal's TYPO3 CMS webs".
+
 ## [14.2.1] - 2026-12-21
 
 ### Changed

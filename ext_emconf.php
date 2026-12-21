@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 $EM_CONF[$_EXTKEY] = [
     'title' => 'Marek Skopal Core',
-    'description' => 'Core settings extension.',
+    'description' => 'Core plugin for Marek Skopal\'s TYPO3 CMS webs',
     'category' => 'misc',
     'shy' => '',
     'version' => '14.2.1',
